@@ -1,0 +1,21 @@
+# Business Central AL build & symbol artifacts
+.alpackages/
+.alcache/
+.snapshots/
+*.app
+rad.json
+launch.json
+
+
+# VS Code local state & environment connection (contains tenant/environment info)
+.vscode/launch.json
+.vscode/rad.json
+.vscode/.ropeproject
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local agent context / memory (keep out of GitHub)
+AGENTS.md
